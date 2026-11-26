@@ -218,57 +218,440 @@ trips:
 
   - slug: osaka
     title: 大阪 · 京都
-    subtitle: 环球影城和京都红叶
-    start: "2026-11-20"
-    end: "2026-11-23"
+    subtitle: 大阪、京都与宇治：寺院秋色和动画游戏
+    start: '2026-11-20'
+    end: '2026-11-23'
     days: 4
     type: 境外
-    status: 计划中
+    status: 已去
     region: 日本
-    summary: 三连休加京都红叶主峰，大阪住三晚，一天环球影城，一天京都东山，一天岚山。
-    center: [34.85, 135.6]
+    summary: 大阪城和道顿堀、环球影城与宝可梦中心，京都寺院和街巷之后，再去宇治的任天堂博物馆。
+    center:
+    - 34.85
+    - 135.6
     zoom: 9
     route:
-      - { name: 关西机场, lat: 34.4347, lon: 135.244, kind: flight }
-      - { name: 大阪 · 梅田, lat: 34.7147, lon: 135.507, kind: stay }
-      - { name: 大阪城, lat: 34.6873, lon: 135.5262, kind: drive }
-      - { name: 环球影城, lat: 34.6654, lon: 135.4323, kind: drive }
-      - { name: 京都, lat: 35.0116, lon: 135.7681, kind: train }
-      - { name: 关西机场, lat: 34.4347, lon: 135.244, kind: flight }
+    - name: 关西机场
+      lat: 34.4347
+      lon: 135.244
+      kind: flight
+    - name: 大阪 · 梅田
+      lat: 34.7147
+      lon: 135.507
+      kind: stay
+    - name: 大阪城
+      lat: 34.686386666667
+      lon: 135.526261666667
+      kind: train
+    - name: 道顿堀
+      lat: 34.66937
+      lon: 135.501358333333
+      kind: train
+    - name: 环球影城
+      lat: 34.667838333333
+      lon: 135.435988333333
+      kind: train
+    - name: 大阪宝可梦中心
+      lat: 34.673211666667
+      lon: 135.500503333333
+      kind: train
+    - name: 京都
+      lat: 34.994511666667
+      lon: 135.785491666667
+      kind: train
+    - name: 宇治 · 任天堂博物馆
+      lat: 34.893046666667
+      lon: 135.783613333333
+      kind: train
+    - name: 大阪 · 返程日
+      lat: 34.666296666667
+      lon: 135.506225
+      kind: train
+    - name: 关西机场
+      lat: 34.4347
+      lon: 135.244
+      kind: flight
     highlights:
-      - 环球影城
-      - 京都东山红叶
-      - 大阪城
-      - 岚山竹林
+    - 环球影城与柯南4D
+    - 京都寺院和街巷
+    - 大阪、京都宝可梦中心
+    - 宇治任天堂博物馆
     story:
-      - "三连休加京都红叶主峰：11/21 周六、11/22 周日、11/23 周一是日本的三连休；清水寺、东福寺、岚山都在峰值人流，USJ 周六也接近全年峰值。"
-      - "住梅田 SEIHA，到 USJ 单程 28 分钟、到京都 45 分钟、到关西机场 75 分钟；比原来的 Moxy 远一点，但三晚便宜约 ¥2,600。16:00 才能入住、没有前台，D1 和 D4 都要先解决行李。"
-      - "D1 机场 → 大阪城 → 梅田夜景；D2 环球影城一整天；D3 京都东山红叶线（稻荷 → 东福寺 → 清水寺 → 祇园 → 永观堂）；D4 退房 → 岚山 → 回大阪取行李 → 关西机场。"
-      - "还没出发，实拍等回来补；先把路线、交通和每天的骨架放好。"
+    - 这次住在大阪，京都和宇治放在同一天。最开心的两处，是超级任天堂世界和任天堂博物馆。寺院、街巷和鸭川也都留下了照片，就按这四天慢慢记下来。
+    journal: {
+      "title": "大阪、京都与宇治",
+      "subtitle": "寺院、街巷，还有动画和游戏里的世界。",
+      "sections": [
+        {
+          "number": 1,
+          "date": "11 / 20",
+          "nav": "抵达大阪",
+          "title": "从道顿堀的夜景开始",
+          "blocks": [
+            {
+              "paragraphs": [
+                "抵达关西后，先游览大阪城，晚上去了道顿堀。河边的招牌亮起来，人也很多。关西这趟，就从大阪的夜景开始。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_6962.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "date": "11 / 21",
+          "nav": "环球影城",
+          "title": "走进超级任天堂世界",
+          "blocks": [
+            {
+              "paragraphs": [
+                "一早到了环球影城，入口和安检口已经都是人。上午的照片里，留下了侏罗纪公园的落水场面和柯南4D的入口。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_6982.jpg",
+                "IMG_6994.jpg"
+              ]
+            },
+            {
+              "photos": [
+                "jurassic-splash.jpg"
+              ]
+            },
+            {
+              "paragraphs": [
+                "超级任天堂世界是这次最开心的地方。买的优速通也最物超所值：每个项目都省下了很多排队时间。"
+              ]
+            },
+            {
+              "photos": [
+                "super-nintendo-world.jpg"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7003.jpg",
+                "IMG_7008.jpg"
+              ]
+            },
+            {
+              "paragraphs": [
+                "除了马里奥和咚奇刚，也拍了霍格沃茨。离开环球影城后，又去逛了大阪的宝可梦中心。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7015.jpg",
+                "IMG_7019.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "date": "11 / 22",
+          "nav": "京都与宇治",
+          "title": "京都走走，再去任天堂博物馆",
+          "blocks": [
+            {
+              "heading": "从清水寺到金阁寺"
+            },
+            {
+              "paragraphs": [
+                "这一天从清水寺开始。下山走过周边街巷，再去金阁寺。寺院和老街之外，这一路也总能接上熟悉的动画与游戏。"
+              ]
+            },
+            {
+              "photos": [
+                "kiyomizu-conan-comparison.jpg"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7068.jpg",
+                "IMG_7073.jpg"
+              ]
+            },
+            {
+              "heading": "本能寺、鸭川和伏见稻荷"
+            },
+            {
+              "paragraphs": [
+                "接着逛了京都宝可梦中心。不管在哪家 Pokémon Center，人总是一如既往地多；大阪、京都这两家都没例外。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7094.jpg"
+              ]
+            },
+            {
+              "paragraphs": [
+                "之后到了本能寺，再去鸭川。京都确实适合 city walk，寺院和街巷都想多走走。"
+              ]
+            },
+            {
+              "photos": [
+                "honnoji-mainhall.jpg",
+                "IMG_7108.jpg"
+              ]
+            },
+            {
+              "paragraphs": [
+                "走到鸭川，又会想到《迷宫的十字路》里沿河的茶屋和夜景。电影里是夜晚，这次留下的是秋天白昼的河岸。"
+              ]
+            },
+            {
+              "photos": [
+                "kamogawa-conan-comparison.jpg"
+              ]
+            },
+            {
+              "paragraphs": [
+                "这一天还去了伏见稻荷，照片里留下了层层叠叠的朱红鸟居。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7116.jpg"
+              ]
+            },
+            {
+              "heading": "把下午留给任天堂"
+            },
+            {
+              "paragraphs": [
+                "下午到了宇治的任天堂博物馆。这是本次行程中最开心、也是游玩时间最长的单点项目。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7131.jpg"
+              ]
+            },
+            {
+              "paragraphs": [
+                "从角色墙拍到亮灯后的庭院，离开时天已经暗了。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7135.jpg",
+                "IMG_7141.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "date": "11 / 23",
+          "nav": "大阪收尾",
+          "title": "大阪城、黑门市场，然后返程",
+          "blocks": [
+            {
+              "paragraphs": [
+                "最后一天留在大阪。又到了大阪城，拍下秋叶里的天守阁，也拍了大阪府警察本部的外观。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7155.jpg",
+                "IMG_7156.jpg"
+              ]
+            },
+            {
+              "paragraphs": [
+                "随后去逛黑门市场，关西这趟就在大阪收了尾。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7161.jpg"
+              ]
+            }
+          ]
+        }
+      ],
+      "closing_title": "几件小事，也想记下来",
+      "closing": [
+        "日本的拉面对我来说很咸，口味确实重。居酒屋的刺身和炸物倒是都挺好吃，那顿人均大约 3,000 日元，我觉得也不贵。",
+        "铁路确实方便。我的感觉是，这也可能和城市比较紧凑有关。",
+        "相比大阪，我还是更喜欢京都。京都的人文历史更合我的兴趣，也很适合 city walk；大阪给我的感觉更适合购物。"
+      ]
+    }
     gallery:
-      - { src: "/images/travel/osaka/route.jpg", alt: "大阪京都路线图", caption: "计划路线：关西机场 → 大阪 → 京都 → 关西机场" }
-    photo_note: "还没出发，先放计划路线图。"
+    - src: /images/travel/osaka/IMG_6962.jpg
+      alt: 道顿堀
+      caption: "道顿堀亮灯，到了平次和和叶的主场。"
+      day: '2026-11-20'
+      lat: 34.66937
+      lon: 135.501358333333
+    - src: /images/travel/osaka/IMG_6982.jpg
+      alt: 环球影城入口
+      caption: "今天的行程：先跟柯南查案，再去马里奥的世界。"
+      day: '2026-11-21'
+      lat: 34.667838333333
+      lon: 135.435988333333
+    - src: /images/travel/osaka/jurassic-splash.jpg
+      alt: 侏罗纪公园乘船落水后激起高高的水花，船身仍清晰可见
+      caption: "《侏罗纪公园》这一关：船刚落下，水花就冲了上来。"
+      full_frame: true
+      day: '2026-11-21'
+      lat: 34.665
+      lon: 135.4301
+    - src: /images/travel/osaka/IMG_6994.jpg
+      alt: 名侦探柯南4D
+      caption: "《名侦探柯南4-D：星空的宝石》，这次坐进了柯南的案件现场。"
+      day: '2026-11-21'
+      lat: 34.664928333333
+      lon: 135.434646666667
+    - src: /images/travel/osaka/super-nintendo-world.jpg
+      alt: 正对马里奥山丘的超级任天堂世界
+      caption: "问号砖块、金币和石砖怪都在眼前，终于走进《超级马里奥》的世界。"
+      day: '2026-11-21'
+      place: 环球影城
+      pos: center 65%
+    - src: /images/travel/osaka/IMG_7003.jpg
+      alt: 库巴城堡
+      caption: "库巴已经在城堡里等着了，《马里奥赛车》准备发车。"
+      day: '2026-11-21'
+      lat: 34.668175
+      lon: 135.429658333333
+    - src: /images/travel/osaka/IMG_7008.jpg
+      alt: 咚奇刚园区
+      caption: "从蘑菇王国转场咚奇刚，下一关进丛林。"
+      day: '2026-11-21'
+      lat: 34.668136666667
+      lon: 135.430588333333
+    - src: /images/travel/osaka/IMG_7015.jpg
+      alt: 霍格沃茨城堡
+      caption: "霍格沃茨到了，今天麻瓜也能入学。"
+      day: '2026-11-21'
+      lat: 34.668238333333
+      lon: 135.431533333333
+    - src: /images/travel/osaka/IMG_7019.jpg
+      alt: 大阪宝可梦中心
+      caption: "大阪 Pokémon Center，宝可梦和训练家都到齐了。"
+      day: '2026-11-21'
+      lat: 34.673211666667
+      lon: 135.500503333333
+    - src: /images/travel/osaka/kiyomizu-conan-comparison.jpg
+      alt: 左侧为清水寺实拍，右侧为《红色修学旅行》动画画面
+      caption: ''
+      comparison: true
+      day: '2026-11-22'
+      lat: 34.994505555555556
+      lon: 135.78546111111112
+    - src: /images/travel/osaka/IMG_7068.jpg
+      alt: 清水寺周边街巷
+      caption: "从新一和小兰的修学旅行舞台下来，接着逛京都的老街。"
+      day: '2026-11-22'
+      lat: 34.998191666667
+      lon: 135.78087
+    - src: /images/travel/osaka/IMG_7073.jpg
+      alt: 金阁寺
+      caption: "宝可梦金银：风王在哪呢？"
+      day: '2026-11-22'
+      lat: 35.038952833333
+      lon: 135.728745
+    - src: /images/travel/osaka/IMG_7094.jpg
+      alt: 京都宝可梦中心
+      caption: "京都 Pokémon Center，皮卡丘在，人也还是那么多。"
+      day: '2026-11-22'
+      lat: 35.003658333333
+      lon: 135.7583
+    - src: /images/travel/osaka/honnoji-mainhall.jpg
+      alt: 本能寺本堂正面近景
+      caption: "敌在本能寺！"
+      day: '2026-11-22'
+      place: 京都
+    - src: /images/travel/osaka/IMG_7108.jpg
+      alt: 本能寺信长公庙
+      caption: "信长公庙前，《信长之野望》的战国故事忽然有了实景。"
+      day: '2026-11-22'
+      lat: 35.010088883333
+      lon: 135.768403333333
+    - src: /images/travel/osaka/kamogawa-conan-comparison.jpg
+      alt: 左侧为鸭川秋日实拍，右侧为《迷宫的十字路》的鸭川夜景；场景对照，非同机位
+      caption: ''
+      comparison: true
+      day: '2026-11-22'
+      lat: 35.010833333333
+      lon: 135.77133
+    - src: /images/travel/osaka/IMG_7116.jpg
+      alt: 伏见稻荷大社
+      caption: "伏见稻荷的千本鸟居，走进《稻荷恋之歌》的世界。"
+      day: '2026-11-22'
+      lat: 34.967121666667
+      lon: 135.774216666667
+    - src: /images/travel/osaka/IMG_7131.jpg
+      alt: 任天堂博物馆角色墙
+      caption: "任天堂角色大集合，很像《任天堂明星大乱斗》开场前的全员到齐。"
+      day: '2026-11-22'
+      lat: 34.89257
+      lon: 135.784378333333
+    - src: /images/travel/osaka/IMG_7135.jpg
+      alt: 任天堂博物馆庭院
+      caption: "天黑了，马里奥的像素城堡也亮起了灯。"
+      day: '2026-11-22'
+      lat: 34.892553333333
+      lon: 135.784333333333
+    - src: /images/travel/osaka/IMG_7141.jpg
+      alt: 任天堂博物馆外立面
+      caption: "从马里奥的世界出来，任天堂博物馆门外已经天黑。"
+      day: '2026-11-22'
+      lat: 34.893046666667
+      lon: 135.783613333333
+    - src: /images/travel/osaka/IMG_7155.jpg
+      alt: 大阪城
+      caption: "从《迷宫的十字路》开场的平次，到《浪花剑士与太阁城》，大阪城一直是熟悉的背景。"
+      day: '2026-11-23'
+      lat: 34.686386666667
+      lon: 135.526261666667
+    - src: /images/travel/osaka/IMG_7156.jpg
+      alt: 大阪府警察本部
+      caption: "从《迷宫的十字路》里的服部平藏，走到现实中的大阪府警；照片是现在的本部大楼。"
+      day: '2026-11-23'
+      lat: 34.683288333333
+      lon: 135.52127
+    - src: /images/travel/osaka/IMG_7161.jpg
+      alt: 黑门市场
+      caption: "逛到黑门市场，大阪篇先切到美食番。"
+      day: '2026-11-23'
+      lat: 34.666296666667
+      lon: 135.506225
+    reference_sources:
+    - label: 清水寺动画图源
+      url: https://www.j-culturearc.com/conan-osaka-locations/
+    - label: 鸭川剧场版图源
+      url: https://yvonneblog.com/post-212824903/
+    photo_note: 照片按拍摄日期归入每天；有 GPS 的照片按原片定位，其余按城市或已知景点归组。连线只表示地点顺序。
     itinerary:
-      - date: 2026-11-20
-        title: 关西机场 → 大阪
-        items:
-          - 入住梅田 SEIHA，先存行李
-          - 大阪城，梅田夜景
-      - date: 2026-11-21
-        title: 环球影城
-        items:
-          - 全天 USJ，Express Pass 提前买
-      - date: 2026-11-22
-        title: 京都东山红叶线
-        items:
-          - 京都站 → 稻荷 → 东福寺
-          - 清水寺 → 祇园 → 永观堂
-      - date: 2026-11-23
-        title: 岚山 → 关西机场
-        items:
-          - 退房，行李寄存在天神桥筋六丁目
-          - 嵯峨岚山 → 渡月桥 → 竹林 → 常寂光寺
-          - 回大阪取行李，去关西机场
+    - date: '2026-11-20'
+      title: 抵达大阪，晚上去道顿堀
+      items:
+      - 抵达关西，游览大阪城
+      - 晚上逛道顿堀
+    - date: '2026-11-21'
+      title: 环球影城，以及大阪的宝可梦中心
+      items:
+      - 环球影城：柯南4D、超级任天堂世界、库巴城堡、咚奇刚和霍格沃茨
+      - 离园后逛大阪宝可梦中心
+    - date: '2026-11-22'
+      title: 京都寺院、街巷和宇治的任天堂博物馆
+      items:
+      - 清水寺及周边街巷 → 金阁寺 → 京都宝可梦中心
+      - 本能寺 → 鸭川 → 伏见稻荷大社
+      - 下午参观宇治任天堂博物馆，傍晚离馆
+    - date: '2026-11-23'
+      title: 大阪城、府警本部和黑门市场，返程
+      items:
+      - 再次游览大阪城，拍摄大阪府警察本部外观
+      - 逛黑门市场，随后返程
 
   - slug: zhedong
     title: 浙东大环线

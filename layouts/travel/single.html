@@ -4,10 +4,13 @@
 {{- if $matches }}{{ $trip = index $matches 0 }}{{ end -}}
 <link rel="stylesheet" href="{{ "lib/leaflet/leaflet.css" | relURL }}">
 <link rel="stylesheet" href="{{ "css/travel.css" | relURL }}">
-<div class="travel-v2 trip-detail">
+<div class="travel-v2 trip-detail{{ if $trip.journal }} trip-journal{{ end }}">
   <a class="travel-back" href="{{ "travel/" | relURL }}">← 所有旅行</a>
 
   {{- with $trip }}
+  {{- if .journal }}
+  {{ partial "travel-journal.html" . }}
+  {{- else }}
   <header class="trip-hero">
     <p class="eyebrow">{{ .region }} · {{ .type }}</p>
     <h1>{{ .title }}</h1>
@@ -81,7 +84,7 @@
           {{- with $dayPhotos }}
           <div class="day-photos{{ if gt (len $dayPhotos) 4 }} day-photos-many{{ end }}">
             {{- range . }}
-            <a class="day-photo" href="{{ .src }}" data-photo data-caption="{{ .caption }}">
+            <a class="day-photo{{ if .comparison }} day-photo-comparison{{ end }}" href="{{ .src }}" data-photo data-caption="{{ .caption }}">
               <img src="{{ .src }}" alt="{{ .alt }}" loading="lazy"{{ with .pos }} style="object-position: {{ . }}"{{ end }}>
             </a>
             {{- end }}
@@ -106,18 +109,20 @@
     </div>
     <div class="gallery-grid">
       {{- range . }}
-      <figure>
+      <figure{{ if .comparison }} class="scene-comparison"{{ end }}>
         <a href="{{ .src }}" data-photo data-caption="{{ .caption }}">
           <img src="{{ .src }}" alt="{{ .alt }}" loading="lazy"{{ with .pos }} style="object-position: {{ . }}"{{ end }}>
         </a>
-        <figcaption>{{ .caption }}</figcaption>
+        {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
       </figure>
       {{- end }}
     </div>
   </section>
   {{- end }}
+  {{- with .reference_sources }}<p class="photo-note">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }}</a>　{{ end }}</p>{{ end }}
   {{- with .photo_note }}<p class="photo-note">{{ . }}</p>{{ end }}
   {{- with .note }}<p class="trip-note trip-note-footer">{{ . }}</p>{{ end }}
+  {{- end }}
   {{- else }}
   <p class="travel-empty">这条路线还在整理中。</p>
   {{- end }}

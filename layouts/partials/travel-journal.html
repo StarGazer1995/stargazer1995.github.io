@@ -1,0 +1,44 @@
+{{- $trip := . -}}
+{{- $journal := .journal -}}
+{{- $photos := dict -}}
+{{- range .gallery }}{{ $photos = merge $photos (dict (path.Base .src) .) }}{{ end -}}
+<header class="journal-hero">
+  <p class="journal-kicker">关西 · 旅行手记</p>
+  <h1>{{ $journal.title }}</h1>
+  <p class="journal-deck">{{ $journal.subtitle }}</p>
+  <div class="journal-meta"><span>{{ .start }} — {{ .end }}</span><span>{{ .days }} 天 · 日本</span></div>
+</header>
+<div class="journal-intro">{{ range .story }}<p>{{ . }}</p>{{ end }}</div>
+<nav class="journal-nav" aria-label="游记章节">
+  {{ range $journal.sections }}<a href="#day-{{ .number }}"><span>{{ printf "%02d" (int .number) }}</span>{{ .nav }}</a>{{ end }}
+</nav>
+<div class="journal-body">
+{{ range $journal.sections }}
+  <section class="journal-chapter" id="day-{{ .number }}">
+    <header class="journal-chapter-head"><span class="journal-number">{{ printf "%02d" (int .number) }}</span><div><p class="journal-date">{{ .date }}</p><h2>{{ .title }}</h2></div></header>
+    {{ range .blocks }}
+      {{ with .heading }}<h3 class="journal-subhead">{{ . }}</h3>{{ end }}
+      {{ with .paragraphs }}<div class="journal-prose">{{ range . }}<p>{{ . }}</p>{{ end }}</div>{{ end }}
+      {{ with .photos }}
+      <div class="journal-photos{{ if eq (len .) 1 }} journal-photos-single{{ end }}">
+        {{ range . }}{{ $photo := index $photos . }}
+        {{ with $photo }}
+        <figure class="{{ if .comparison }}scene-comparison{{ else if .full_frame }}full-frame-photo{{ else }}journal-photo{{ end }}">
+          <a href="{{ .src }}" data-photo data-caption="{{ .caption }}"><img src="{{ .src }}" alt="{{ .alt }}" loading="lazy" decoding="async"{{ with .pos }} style="object-position: {{ . }}"{{ end }}></a>
+          {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+        </figure>
+        {{ else }}{{ errorf "Journal photo not found: %s" . }}{{ end }}
+        {{ end }}
+      </div>
+      {{ end }}
+    {{ end }}
+  </section>
+{{ end }}
+<section class="journal-closing" id="impressions"><p class="journal-kicker">吃饭、交通与城市印象</p><h2>{{ $journal.closing_title }}</h2><div class="journal-prose">{{ range $journal.closing }}<p>{{ . }}</p>{{ end }}</div></section>
+</div>
+<section class="journal-route" aria-labelledby="journal-route-title">
+  <div class="journal-route-head"><div><p class="journal-kicker">回看路线</p><h2 id="journal-route-title">这四天走过的地方</h2></div><p>大阪 · 京都 · 宇治</p></div>
+  <div class="trip-map-card"><div id="trip-map" class="trip-map"></div><span class="map-zoom-hint">双指捏合缩放 · 点击地图可用滚轮</span></div>
+  <p class="journal-route-note">{{ .photo_note }}</p>
+</section>
+<details class="journal-sources"><summary>照片与动画画面来源</summary><p>旅行照片来自本人拍摄及本次上传选片，本能寺近景取自原视频。动画对照图保留完整画面。</p><ul>{{ range .reference_sources }}<li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }}</a></li>{{ end }}</ul><p>鸭川与《迷宫的十字路》为河岸场景对照，尚未核实为同一机位。</p></details>
