@@ -294,6 +294,16 @@ trips:
               ]
             },
             {
+              "paragraphs": [
+                "第一晚先吃了一碗肉饭，再接着逛道顿堀。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_6959.jpg"
+              ]
+            },
+            {
               "photos": [
                 "IMG_6962.jpg"
               ]
@@ -348,6 +358,25 @@ trips:
                 "IMG_7015.jpg",
                 "IMG_7019.jpg"
               ]
+            },
+            {
+              "heading": "逛完之后，去居酒屋"
+            },
+            {
+              "paragraphs": [
+                "逛完宝可梦中心，晚上在居酒屋吃了刺身、寿司和天妇罗。刺身和炸物都挺好吃，那顿人均大约 3,000 日元，我觉得也不贵。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7023.jpg",
+                "IMG_7024.jpg"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7025.jpg"
+              ]
             }
           ]
         },
@@ -387,6 +416,16 @@ trips:
             {
               "photos": [
                 "IMG_7094.jpg"
+              ]
+            },
+            {
+              "paragraphs": [
+                "逛到中午，先吃碗面，再继续去本能寺和鸭川。"
+              ]
+            },
+            {
+              "photos": [
+                "IMG_7106.jpg"
               ]
             },
             {
@@ -624,6 +663,41 @@ trips:
       day: '2026-11-23'
       lat: 34.666296666667
       lon: 135.506225
+    - src: /images/travel/osaka/IMG_6959.jpg
+      alt: 第一晚的肉饭套餐
+      caption: "《孤独的美食家》大阪篇，先从这一碗肉饭开始。"
+      full_frame: true
+      day: "2026-11-20"
+      lat: 34.670391666667
+      lon: 135.501021666667
+    - src: /images/travel/osaka/IMG_7023.jpg
+      alt: 居酒屋的刺身拼盘
+      caption: "今天先把案件放一边，毛利小五郎的居酒屋时间到了。"
+      full_frame: true
+      day: "2026-11-21"
+      lat: 34.666338333333
+      lon: 135.497453333333
+    - src: /images/travel/osaka/IMG_7024.jpg
+      alt: 居酒屋的寿司拼盘
+      caption: "大阪篇切到美食番，下一盘是寿司。"
+      full_frame: true
+      day: "2026-11-21"
+      lat: 34.666363333333
+      lon: 135.497466666667
+    - src: /images/travel/osaka/IMG_7025.jpg
+      alt: 居酒屋的天妇罗拼盘
+      caption: "《孤独的美食家》加餐：天妇罗也上桌了。"
+      full_frame: true
+      day: "2026-11-21"
+      lat: 34.666461666667
+      lon: 135.497466666667
+    - src: /images/travel/osaka/IMG_7106.jpg
+      alt: 京都午饭的一碗面，配有葱花、海苔和蛋
+      caption: "京都的面馆时间，先替鸣人拍下这一碗。"
+      full_frame: true
+      day: "2026-11-22"
+      lat: 35.004963883333
+      lon: 135.761628333333
     reference_sources:
     - label: 清水寺动画图源
       url: https://www.j-culturearc.com/conan-osaka-locations/
